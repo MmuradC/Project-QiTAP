@@ -1,0 +1,28 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / frontend
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Local runtime and generated files
+backend.log
+outputs/
+logs/
+uploads/
+.env
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Generated example output
+Quantum/examples/energy_levels.png

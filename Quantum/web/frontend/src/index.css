@@ -1,0 +1,263 @@
+:root {
+  /* User Custom Palette */
+  --color-1: #10002b;
+  --color-2: #240046;
+  --color-3: #3c096c;
+  --color-4: #5a189a;
+  --color-5: #7b2cbf;
+  --color-6: #9d4edd;
+  --color-7: #c77dff;
+  --color-8: #e0aaff;
+  
+  /* Color Palette - Updated Theme */
+  --bg-layer-01: var(--color-1);
+  --bg-layer-02: var(--color-2);
+  --bg-cool-gray-80: var(--color-3);
+  --bg-black-100: #000000;
+  
+  --text-primary: var(--color-8);
+  --text-secondary: var(--color-7);
+  --text-link: var(--color-6);
+  --text-link-hover: var(--color-8);
+  --text-gray-10: var(--color-8);
+  --text-caption: var(--color-5);
+  
+  --primary-button-bg: var(--color-4);
+  --primary-button-hover: var(--color-5);
+  --primary-button-text: var(--color-8);
+  
+  --secondary-button-bg: var(--color-2);
+  --secondary-button-hover: var(--color-3);
+  --secondary-button-text: var(--color-8);
+  
+  --border-color: var(--color-3);
+  --border-focus: var(--color-6);
+
+  --accent-purple: var(--color-5);
+  --accent-blue: var(--color-6);
+  
+  /* Typography */
+  --font-family-sans: 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif;
+  --font-family-mono: 'IBM Plex Mono', 'Menlo', 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', Courier, monospace;
+  
+  /* Spacing */
+  --spacing-2: 0.125rem; /* 2px */
+  --spacing-4: 0.25rem;  /* 4px */
+  --spacing-8: 0.5rem;   /* 88px */
+  --spacing-16: 1rem;    /* 16px */
+  --spacing-24: 1.5rem;  /* 24px */
+  --spacing-32: 2rem;    /* 32px */
+  --spacing-40: 2.5rem;  /* 40px */
+  --spacing-48: 3rem;    /* 48px */
+  --spacing-64: 4rem;    /* 64px */
+  
+  /* Layout constraints */
+  --max-width: 1440px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-family-sans);
+  background-color: var(--bg-layer-01);
+  color: var(--text-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin-top: 0;
+  margin-bottom: var(--spacing-16);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 3rem;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: 2.25rem;
+}
+
+h3 {
+  font-size: 1.75rem;
+}
+
+h4 {
+  font-size: 1.25rem;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: var(--spacing-16);
+  font-size: 1rem;
+  color: var(--text-secondary);
+}
+
+a {
+  color: var(--text-link);
+  text-decoration: none;
+  transition: color 0.1s ease-in-out;
+}
+
+a:hover {
+  color: var(--text-link-hover);
+  text-decoration: underline;
+}
+
+ul, ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  padding: 0;
+}
+
+/* Utility Classes */
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--spacing-24);
+}
+
+/* CSS Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-32);
+}
+
+@media (min-width: 672px) {
+  .grid {
+    grid-template-columns: repeat(8, 1fr);
+  }
+}
+
+@media (min-width: 1056px) {
+  .grid {
+    grid-template-columns: repeat(16, 1fr);
+  }
+}
+
+/* Flexbox */
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.justify-center { justify-content: center; }
+.gap-8 { gap: var(--spacing-8); }
+.gap-16 { gap: var(--spacing-16); }
+.gap-32 { gap: var(--spacing-32); }
+.flex-wrap { flex-wrap: wrap; }
+
+/* Spacing Utilities */
+.mt-16 { margin-top: var(--spacing-16); }
+.mt-32 { margin-top: var(--spacing-32); }
+.mb-16 { margin-bottom: var(--spacing-16); }
+.mb-32 { margin-bottom: var(--spacing-32); }
+.mb-64 { margin-bottom: var(--spacing-64); }
+.py-32 { padding-top: var(--spacing-32); padding-bottom: var(--spacing-32); }
+.py-64 { padding-top: var(--spacing-64); padding-bottom: var(--spacing-64); }
+.pt-32 { padding-top: var(--spacing-32); }
+.pt-64 { padding-top: var(--spacing-64); }
+.pb-32 { padding-bottom: var(--spacing-32); }
+.pb-64 { padding-bottom: var(--spacing-64); }
+
+/* Typography Utilities */
+.text-primary { color: var(--text-primary); }
+.text-secondary { color: var(--text-secondary); }
+.text-caption { font-size: 0.875rem; color: var(--text-caption); }
+.text-body-compact { font-size: 0.875rem; line-height: 1.4; }
+.font-bold { font-weight: 600; }
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* Background Utilities */
+.bg-layer-01 { background-color: var(--bg-layer-01); }
+.bg-layer-02 { background-color: var(--bg-layer-02); }
+.bg-cool-gray-80 { background-color: var(--bg-cool-gray-80); }
+.bg-black-100 { background-color: var(--bg-black-100); }
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-16) var(--spacing-24);
+  font-size: 1rem;
+  line-height: 1;
+  text-decoration: none;
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+  min-height: 48px;
+  border-radius: 0; /* IBM design typically uses square buttons or slight rounding. Let's go square for strict IBM look */
+}
+
+.btn-primary {
+  background-color: var(--primary-button-bg);
+  color: var(--primary-button-text);
+  border: 1px solid transparent;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-button-hover);
+  text-decoration: none;
+  color: var(--primary-button-text);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+}
+
+.btn-secondary:hover {
+  background-color: var(--secondary-button-bg);
+  text-decoration: none;
+  border-color: var(--text-primary);
+}
+
+.btn-ghost {
+  background-color: transparent;
+  color: var(--text-link);
+  padding: var(--spacing-8) var(--spacing-16);
+}
+
+.btn-ghost:hover {
+  background-color: var(--bg-layer-02);
+  color: var(--text-link-hover);
+  text-decoration: none;
+}
+
+.btn-icon {
+  margin-left: var(--spacing-16);
+}
+
+/* Section Wrapper */
+.section-wrapper {
+  position: relative;
+  width: 100%;
+}

@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qitap"
+version = "0.2.0"
+authors = [
+  { name = "The Questum", email = "contact@thequestum.com" },
+]
+description = "Quantum Integrated Transmon Analysis Platform"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "scipy",
+    "matplotlib",
+    "pandas",
+    "qutip",
+    "qiskit",
+    "qiskit-aer",
+    "fastapi",
+    "uvicorn",
+    "fpdf2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "httpx",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools]
+packages = ["qitap"]

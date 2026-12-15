@@ -1,0 +1,12 @@
+numpy==2.4.4
+scipy==1.17.1
+matplotlib==3.10.9
+pandas==3.0.2
+pytest==9.0.3
+httpx==0.29.0
+qiskit==2.4.1
+qiskit-aer==0.17.2
+qutip==5.2.3
+fastapi==0.136.1
+uvicorn==0.46.0
+fpdf2==2.9.0
